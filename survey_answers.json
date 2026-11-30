@@ -1539,105 +1539,147 @@
       "house_id": "id215252",
       "variable_name": "exterior_color_harmony",
       "user_grade": "Good",
-      "updated_at": "2026-11-30T20:14:30.300037"
+      "updated_at": "2026-11-30T20:15:59.623477"
     },
     {
       "username": "user2",
       "house_id": "id215252",
       "variable_name": "interior_condition",
       "user_grade": "Average",
-      "updated_at": "2026-11-30T20:14:30.300037"
+      "updated_at": "2026-11-30T20:15:59.623477"
     },
     {
       "username": "user2",
       "house_id": "id215252",
       "variable_name": "kitchen_natural_light",
       "user_grade": "Excellent",
-      "updated_at": "2026-11-30T20:14:30.300037"
+      "updated_at": "2026-11-30T20:15:59.623477"
     },
     {
       "username": "user2",
       "house_id": "id215252",
       "variable_name": "kitchen_spaciousness",
       "user_grade": "Excellent",
-      "updated_at": "2026-11-30T20:14:30.300037"
+      "updated_at": "2026-11-30T20:15:59.623477"
     },
     {
       "username": "user2",
       "house_id": "id215252",
       "variable_name": "outdoor_maintenance_level",
       "user_grade": "Good",
-      "updated_at": "2026-11-30T20:14:30.300037"
+      "updated_at": "2026-11-30T20:15:59.623477"
     },
     {
       "username": "user2",
       "house_id": "id215252",
       "variable_name": "photo_color_accuracy",
       "user_grade": "Good",
-      "updated_at": "2026-11-30T20:14:30.300037"
+      "updated_at": "2026-11-30T20:15:59.623477"
     },
     {
       "username": "user2",
       "house_id": "id231251",
       "variable_name": "exterior_condition",
       "user_grade": "Average",
-      "updated_at": "2026-11-30T20:14:30.300037"
+      "updated_at": "2026-11-30T20:15:59.623477"
     },
     {
       "username": "user2",
       "house_id": "id231251",
       "variable_name": "interior_cleanliness",
       "user_grade": "Bad",
-      "updated_at": "2026-11-30T20:14:30.300037"
+      "updated_at": "2026-11-30T20:15:59.623477"
     },
     {
       "username": "user2",
       "house_id": "id231251",
       "variable_name": "interior_color_harmony",
       "user_grade": "Good",
-      "updated_at": "2026-11-30T20:14:30.300037"
+      "updated_at": "2026-11-30T20:15:59.623477"
     },
     {
       "username": "user2",
       "house_id": "id231251",
       "variable_name": "interior_spaciousness",
       "user_grade": "Excellent",
-      "updated_at": "2026-11-30T20:14:30.300037"
+      "updated_at": "2026-11-30T20:15:59.623477"
     },
     {
       "username": "user2",
       "house_id": "id231251",
       "variable_name": "lighting_fixture_quality",
       "user_grade": "Average",
-      "updated_at": "2026-11-30T20:14:30.300037"
+      "updated_at": "2026-11-30T20:15:59.623477"
     },
     {
       "username": "user2",
       "house_id": "id231251",
       "variable_name": "photo_composition_quality",
       "user_grade": "Good",
-      "updated_at": "2026-11-30T20:14:30.300037"
+      "updated_at": "2026-11-30T20:15:59.623477"
+    },
+    {
+      "username": "user2",
+      "house_id": "id231669",
+      "variable_name": "bathroom_spaciousness",
+      "user_grade": "Good",
+      "updated_at": "2026-11-30T20:15:59.623477"
+    },
+    {
+      "username": "user2",
+      "house_id": "id231669",
+      "variable_name": "exterior_lighting_ambience",
+      "user_grade": "Unknown",
+      "updated_at": "2026-11-30T20:15:59.623477"
+    },
+    {
+      "username": "user2",
+      "house_id": "id231669",
+      "variable_name": "neighborhood_visual_quality",
+      "user_grade": "Excellent",
+      "updated_at": "2026-11-30T20:15:59.623477"
     },
     {
       "username": "user2",
       "house_id": "id234492",
       "variable_name": "bathroom_fixture_modernity",
       "user_grade": "Terrible",
-      "updated_at": "2026-11-30T20:14:30.300037"
+      "updated_at": "2026-11-30T20:15:59.623477"
     },
     {
       "username": "user2",
       "house_id": "id234492",
       "variable_name": "exterior_design_cohesion",
       "user_grade": "Average",
-      "updated_at": "2026-11-30T20:14:30.300037"
+      "updated_at": "2026-11-30T20:15:59.623477"
+    },
+    {
+      "username": "user2",
+      "house_id": "id234492",
+      "variable_name": "interior_material_quality",
+      "user_grade": "Average",
+      "updated_at": "2026-11-30T20:15:59.623477"
+    },
+    {
+      "username": "user2",
+      "house_id": "id234492",
+      "variable_name": "kitchen_condition",
+      "user_grade": "Average",
+      "updated_at": "2026-11-30T20:15:59.623477"
     },
     {
       "username": "user2",
       "house_id": "id234492",
       "variable_name": "neighborhood_visual_quality",
       "user_grade": "Bad",
-      "updated_at": "2026-11-30T20:14:30.300037"
+      "updated_at": "2026-11-30T20:15:59.623477"
+    },
+    {
+      "username": "user2",
+      "house_id": "id234492",
+      "variable_name": "visual_occlusion_level",
+      "user_grade": "Average",
+      "updated_at": "2026-11-30T20:15:59.623477"
     }
   ]
 }
