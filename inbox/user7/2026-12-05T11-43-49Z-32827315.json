@@ -1,0 +1,12 @@
+{
+  "username": "user7",
+  "saved_at": "2026-12-05T11:26:36.383Z",
+  "validation": {
+    "exterior_architectural_style": {
+      "relevant": "yes",
+      "t": 1796469993879,
+      "updated_at": "2026-12-05T11:26:33.879Z"
+    }
+  },
+  "scores": {}
+}
